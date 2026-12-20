@@ -37,8 +37,8 @@ img{width:88px;height:31px;image-rendering:pixelated;}
 
 .radio {display: block;cursor: pointer;}
 .radio input {position: absolute;opacity: 0;}
-.radio span::before {content: "[ ] ";white-space: pre;}
-.radio input:checked + span::before {content: "[*] ";}
+.radio span::before {content: "( ) ";white-space: pre;}
+.radio input:checked + span::before {content: "(*) ";}
 .radio input:focus-visible + span {outline: 1px dotted currentColor;outline-offset: 2px;}
 
 @media (max-width:770px) {
@@ -90,8 +90,7 @@ http://дополнительный-адрес/~если_есть" required>{{UR
    <label for="about">Описание*:</label><br>
    <textarea name="about" rows="3" cols="64" placeholder="Введите текст..." required>{{ABOUT}}</textarea><br>
    <fieldset>
-      <legend>Тип</legend>
-      
+      <legend>Тип</legend><br>
       <label class="radio">
          <input type="radio" name="type_id" value="1" {{CHECKED_1}}/>
          <span aria-hidden="true"></span>персональный сайт
@@ -116,8 +115,8 @@ http://дополнительный-адрес/~если_есть" required>{{UR
    <label for="email">Опционально можете написать свой email, чтобы узнать о статусе рассмотрения заявки:</label>
    <input type="email" name="email" placeholder="example@mail.su" value="{{EMAIL}}"><br><br>
 
-   <label for="captcha_answer">Решите пример*:</label><br>
    <pre>{{CAPTCHA_ART}}</pre><br>
+   <label for="captcha_answer">Решите пример выше (ответ арабскими цифрами)*:</label>
    <input type="hidden" name="captcha_token" value="{{CAPTCHA_TOKEN}}">
    <input type="text" name="captcha_answer" autocomplete="off" required><br><br>
 
