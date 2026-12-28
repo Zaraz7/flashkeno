@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "created_at": "2026-11-24T09:03:23",
+  "created_at": "2026-12-28T13:13:24",
   "site_types": [
     {
       "id": 1,
@@ -69,7 +69,7 @@
     {
       "id": 1,
       "name": "Ockolus",
-      "button": "Гифка с Gifius.ru (1).gif",
+      "button": "ocolus.gif",
       "about": "Сайт не имеет конкретной направленности, это просто поток идей и сознания, который бесконечно стремится к конечной идее. Рада всем, постараюсь в дальнейшем на сайт выкладывать туториалы, мысли, и ресурсы для разработчика",
       "type_id": 1,
       "main_url": null
@@ -157,7 +157,7 @@
     {
       "id": 12,
       "name": "Личный сайт Тиорина Хабарова",
-      "button": "khabarov.png",
+      "button": "toarin.png",
       "about": "Личный сайт Тиорина Хабарова",
       "type_id": 1,
       "main_url": null
@@ -213,7 +213,7 @@
     {
       "id": 21,
       "name": "lain.in.net",
-      "button": "lainin.png",
+      "button": "lainwired.png",
       "about": "Небольшой, но активный Форум посвященный Lain. Можно общатьтся на любые темы.",
       "type_id": 3,
       "main_url": 71
@@ -252,8 +252,8 @@
     },
     {
       "id": 26,
-      "name": "<small>Russian<br>Creators<br>Web<br>Ring</small>",
-      "button": "",
+      "name": "Russian Creators Web Ring",
+      "button": "rcwr-button.gif",
       "about": "Веб-кольцо независимых сайтов, которые создаются и развиваются на русском языке. Это сообщество людей и проектов, а не стран, национальностей или политики.\n<pre style=\"text-align:center;\"><a href=\"https://dionisiubrovka.github.io/russian-creators-webring/flashkeno/previous\"> &lt;-- </a> [RCWR] <a href=\"https://dionisiubrovka.github.io/russian-creators-webring/flashkeno/next\"> --&gt; </a></pre>",
       "type_id": 167,
       "main_url": null
@@ -263,43 +263,43 @@
     {
       "id": 1,
       "site_id": 1,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://ockolus.neocities.org/"
     },
     {
       "id": 2,
       "site_id": 2,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://forum.narod.ws/"
     },
     {
       "id": 8,
       "site_id": 6,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://vcfg-softworks.do.am/"
     },
     {
       "id": 9,
       "site_id": 5,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://ru.luxfero.su/"
     },
     {
       "id": 10,
       "site_id": 7,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://lorelpage.neocities.org/"
     },
     {
       "id": 16,
       "site_id": 8,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://vobla2.ru"
     },
     {
       "id": 19,
       "site_id": 4,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://lainlife.org/"
     },
     {
@@ -317,7 +317,7 @@
     {
       "id": 28,
       "site_id": 3,
-      "type_id": 1,
+      "type_id": 257,
       "url": "https://retroshow.su"
     },
     {
